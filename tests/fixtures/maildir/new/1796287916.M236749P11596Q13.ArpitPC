@@ -1,0 +1,55 @@
+From: Swasthya Bharat TPA <provider.cell@swasthyabharat.example>
+To: billing@nirmaya-hospital.example
+Date: Fri, 09 Oct 2026 10:46:00 +0530
+Subject: Weekly settlement summary - 3 claims
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============0179698315090137197=="
+
+--===============0179698315090137197==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Dear Team,
+
+Settlement summary for this week:
+
+Sr | Patient | Bill No | Bill Amt | Approved | Short-paid reason
+1 | PRIYA NAIR | HSP/1004 | 3,40,900 | 3,40,900 | -
+2 | FATIMA SHAIKH | HSP/1010 | 2,20,900 | 1,87,200 | Documents not submitted
+3 | HARISH RAO | HSP/1016 | 2,71,300 | 2,71,300 | -
+
+Regards,
+Swasthya Bharat TPA - Provider Cell
+
+--===============0179698315090137197==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Dear Team,</p><p>Settlement summary for this week:</p><table style=3D"bord=
+er-collapse:collapse;font:13px Arial"><tr style=3D"background:#FDE68A"><th st=
+yle=3D"border:1px solid #999;padding:4px 8px">Sr</th><th style=3D"border:1px =
+solid #999;padding:4px 8px">Patient</th><th style=3D"border:1px solid #999;pa=
+dding:4px 8px">Bill No</th><th style=3D"border:1px solid #999;padding:4px 8px=
+">Bill Amt</th><th style=3D"border:1px solid #999;padding:4px 8px">Approved</=
+th><th style=3D"border:1px solid #999;padding:4px 8px">Short-paid reason</th>=
+</tr><tr><td style=3D"border:1px solid #999;padding:4px 8px">1</td><td style=
+=3D"border:1px solid #999;padding:4px 8px">PRIYA NAIR</td><td style=3D"border=
+:1px solid #999;padding:4px 8px">HSP/1004</td><td style=3D"border:1px solid #=
+999;padding:4px 8px">3,40,900</td><td style=3D"border:1px solid #999;padding:=
+4px 8px">3,40,900</td><td style=3D"border:1px solid #999;padding:4px 8px">-</=
+td></tr><tr><td style=3D"border:1px solid #999;padding:4px 8px">2</td><td sty=
+le=3D"border:1px solid #999;padding:4px 8px">FATIMA SHAIKH</td><td style=3D"b=
+order:1px solid #999;padding:4px 8px">HSP/1010</td><td style=3D"border:1px so=
+lid #999;padding:4px 8px">2,20,900</td><td style=3D"border:1px solid #999;pad=
+ding:4px 8px">1,87,200</td><td style=3D"border:1px solid #999;padding:4px 8px=
+">Documents not submitted</td></tr><tr><td style=3D"border:1px solid #999;pad=
+ding:4px 8px">3</td><td style=3D"border:1px solid #999;padding:4px 8px">HARIS=
+H RAO</td><td style=3D"border:1px solid #999;padding:4px 8px">HSP/1016</td><t=
+d style=3D"border:1px solid #999;padding:4px 8px">2,71,300</td><td style=3D"b=
+order:1px solid #999;padding:4px 8px">2,71,300</td><td style=3D"border:1px so=
+lid #999;padding:4px 8px">-</td></tr></table><p>Regards,<br>Swasthya Bharat T=
+PA - Provider Cell</p>
+
+--===============0179698315090137197==--

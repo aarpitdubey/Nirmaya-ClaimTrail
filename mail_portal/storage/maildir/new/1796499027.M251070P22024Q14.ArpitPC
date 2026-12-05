@@ -1,0 +1,49 @@
+From: Swasthya Bharat TPA <provider.cell@swasthyabharat.example>
+To: billing@nirmaya-hospital.example
+Date: Wed, 07 Oct 2026 14:35:00 +0530
+Subject: Weekly settlement summary - 2 claims
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============4062508893222957705=="
+
+--===============4062508893222957705==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Dear Team,
+
+Settlement summary for this week:
+
+Sr | Patient | Bill No | Bill Amt | Approved | Short-paid reason
+1 | SHALINI MENON | HSP/1022 | 1,76,200 | 1,76,200 | -
+2 | DIVYA KRISHNAN | HSP/1028 | 2,20,100 | 2,20,100 | -
+
+Regards,
+Swasthya Bharat TPA - Provider Cell
+
+--===============4062508893222957705==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Dear Team,</p><p>Settlement summary for this week:</p><table style=3D"bord=
+er-collapse:collapse;font:13px Arial"><tr style=3D"background:#FDE68A"><th st=
+yle=3D"border:1px solid #999;padding:4px 8px">Sr</th><th style=3D"border:1px =
+solid #999;padding:4px 8px">Patient</th><th style=3D"border:1px solid #999;pa=
+dding:4px 8px">Bill No</th><th style=3D"border:1px solid #999;padding:4px 8px=
+">Bill Amt</th><th style=3D"border:1px solid #999;padding:4px 8px">Approved</=
+th><th style=3D"border:1px solid #999;padding:4px 8px">Short-paid reason</th>=
+</tr><tr><td style=3D"border:1px solid #999;padding:4px 8px">1</td><td style=
+=3D"border:1px solid #999;padding:4px 8px">SHALINI MENON</td><td style=3D"bor=
+der:1px solid #999;padding:4px 8px">HSP/1022</td><td style=3D"border:1px soli=
+d #999;padding:4px 8px">1,76,200</td><td style=3D"border:1px solid #999;paddi=
+ng:4px 8px">1,76,200</td><td style=3D"border:1px solid #999;padding:4px 8px">=
+-</td></tr><tr><td style=3D"border:1px solid #999;padding:4px 8px">2</td><td =
+style=3D"border:1px solid #999;padding:4px 8px">DIVYA KRISHNAN</td><td style=
+=3D"border:1px solid #999;padding:4px 8px">HSP/1028</td><td style=3D"border:1=
+px solid #999;padding:4px 8px">2,20,100</td><td style=3D"border:1px solid #99=
+9;padding:4px 8px">2,20,100</td><td style=3D"border:1px solid #999;padding:4p=
+x 8px">-</td></tr></table><p>Regards,<br>Swasthya Bharat TPA - Provider Cell<=
+/p>
+
+--===============4062508893222957705==--

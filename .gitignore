@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+database/
+logs/
+integration/claimtrail/output/
+.pytest_cache/

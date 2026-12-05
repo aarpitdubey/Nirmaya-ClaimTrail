@@ -1,0 +1,15 @@
+# Core (HMS, mail, demo)
+flask>=3.0
+aiosmtpd>=1.4          # the SMTP server of Nirmaya Mail
+pandas>=2.2
+fpdf2>=2.7             # the demo's insurer letters (PDF)
+
+# AI integration (ClaimTrail)
+pypdf>=4.0             # read the text of PDF letters
+pydantic>=2.7          # validated, structured AI output
+pydantic-ai>=1.0       # agents (Agent, NativeOutput, FallbackModel)
+openai>=1.40           # client for the OpenAI-compatible gateway (Euri / OpenAI / Gemini-compatible)
+python-dotenv>=1.0     # reads the .env file
+
+# Tests
+pytest>=8.0
