@@ -2,8 +2,6 @@
 
 *An FDE training project · Nirmaya Multispeciality Hospital (a fictional hospital with a real problem)*
 
-**Slides:** [hospital-insurance.netlify.app](https://hospital-insurance.netlify.app/#1)
-
 This repository is a small hospital's IT setup **as it works today**: an old billing system (the HMS), the hospital's
 e-mail, and the insurers who settle its claims. Run it, use it like the billing staff do, and find out why insurance
 settlements cost the hospital days of work and lakhs of rupees every month.
